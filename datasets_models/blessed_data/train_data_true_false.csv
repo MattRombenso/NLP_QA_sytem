@@ -1,0 +1,201 @@
+question,potential_answers,ground_truth,answer
+Dummy variables are used to represent categorical variables in regression models.,True/False,Dummy variables represent categorical variables.,True
+The study was conducted over a period of 6 months.,"True, False",The study was conducted over 6 months.,True
+The study was conducted at multiple sites across the country.,"True, False",The study was conducted at multiple sites.,True
+The ggplot2 function geom_point() is used to create scatter plots.,True/False,The geom_point() function in ggplot2 is used to create scatter plots.,True
+The summarize() function in dplyr is used to summarize data.,"True, False",The summarize() function is used to summarize data.,True
+An AUC value above 80% indicates a good discriminating effect for the logistic regression model.,True/False,An AUC value above 80% suggests that the model has good discriminative ability.,True
+Interaction terms complicate the interpretation of regression models.,True/False,Interaction terms can complicate interpretation.,True
+The study's findings were disseminated through a public health campaign.,"True, False",Findings were shared through a public health campaign.,True
+"In the 'stroke.dta' dataset, 'age' is an example of a categorical variable.",True/False,age' is a continuous variable representing the age of the patient.,False
+The 'stroke_type' variable is an example of a continuous variable.,True/False,stroke_type' is a categorical variable with two levels: Ischemic and Hemorrhagic.,False
+Interaction terms in regression models are specified using the asterisk (*) symbol.,True/False,Interaction terms are specified using the asterisk (*) symbol.,True
+The primary variable of interest in the study was blood pressure.,"True, False",The primary variable of interest was blood pressure.,True
+Participants' dietary intake was monitored throughout the study.,"True, False",Dietary intake was not monitored.,False
+The primary hypothesis of the study was that exercise reduces blood pressure.,"True, False",The primary hypothesis was that exercise reduces blood pressure.,True
+Participants' blood pressure was measured at multiple time points during the study.,"True, False",Blood pressure was measured at multiple time points.,True
+The geom_point() function in ggplot2 creates a bar chart.,"True, False",The geom_point() function creates a scatter plot.,False
+The function gtsummary::tbl_regression() generates a formatted table for logistic regression results.,True/False,The tbl_regression() function from the gtsummary package creates formatted tables for regression results.,True
+4 patients in the peptic ulcer dataset had malena.,"True, False",4 patients had malena.,True
+The adjusted R-squared value can be lower than the R-squared value.,True/False,Adjusted R-squared can be lower than R-squared.,True
+The glm() function cannot be used to fit logistic regression models with interaction terms.,True/False,The glm() function can fit models with interaction terms by including interaction terms in the formula.,False
+The primary hypothesis of the study was tested using a chi-square test.,"True, False",The hypothesis was tested using a linear regression model.,False
+Participants received a detailed report of their individual results.,"True, False",Participants received individual reports.,True
+The control group was given a placebo.,"True, False",The control group received no intervention.,False
+The study's findings were presented at a national conference.,"True, False",The findings were presented at a national conference.,True
+The geom_bar() function in ggplot2 creates a bar chart.,"True, False",The geom_bar() function creates a bar chart.,True
+The coronary dataset contains information on patient demographics.,True/False,The dataset contains demographic information.,True
+The study used a convenience sampling method.,"True, False",Random sampling was used.,False
+116 patients in the peptic ulcer dataset had epigastric pain.,"True, False",116 patients had epigastric pain.,True
+The study included participants from both urban and rural areas.,"True, False",Participants were from urban and rural areas.,True
+AIC stands for Akaike Information Criterion.,True/False,AIC stands for Akaike Information Criterion.,True
+75 patients in the peptic ulcer dataset had small perforation.,"True, False",75 patients had small perforation.,True
+The odds ratio is the same as the log odds in logistic regression.,True/False,The odds ratio is the exponentiated value of the log odds.,False
+The adjusted R-squared value adjusts for the number of predictors in the model.,True/False,Adjusted R-squared adjusts for the number of predictors.,True
+Participants received individualized exercise plans based on their fitness levels.,"True, False",Exercise plans were individualized.,True
+Participants' physical activity was monitored using wearable devices.,"True, False",Wearable devices were used to monitor activity.,True
+Participants were required to log their daily exercise activities.,"True, False",Participants logged daily exercise activities.,True
+Participants' blood pressure was measured at the beginning and end of the study.,"True, False",Blood pressure was measured at both the beginning and end.,True
+The 'lifeExp' variable in the gapminder dataset is a numeric (dbl) variable.,True/False,The 'lifeExp' variable in the gapminder dataset is a numeric (dbl) variable.,True
+AIC is used as a criterion for model comparison in stepwise selection.,True/False,AIC is used for model comparison.,True
+The glm() function in R is limited to linear regression models.,True/False,"The glm() function can fit various types of generalized linear models, including logistic regression.",False
+The study was funded by a government grant.,"True, False",The study was funded by a government grant.,True
+The coronary.dta dataset includes both numerical and categorical variables.,True/False,The dataset includes both types of variables.,True
+The study found no significant change in participants' cholesterol levels.,"True, False",No significant change in cholesterol levels was found.,True
+The odds ratio can be obtained by exponentiating the logistic regression coefficients.,True/False,The odds ratio is the exponentiated value of the logistic regression coefficients.,True
+An odds ratio of 1 indicates no association between the predictor and the outcome.,True/False,An odds ratio of 1 means that the predictor variable has no effect on the odds of the outcome.,True
+Participants' adherence to the exercise program was monitored through weekly check-ins.,"True, False",Adherence was monitored through weekly check-ins.,True
+Participants' blood pressure was measured using a manual sphygmomanometer.,"True, False",An automated blood pressure monitor was used.,False
+Simple linear regression involves multiple predictor variables.,True/False,Simple linear regression involves one predictor variable.,False
+The minimum life expectancy in the gapminder dataset is 30.2.,True/False,The minimum life expectancy in the gapminder dataset is 23.6.,False
+The outcome variable is also known as the dependent variable in regression models.,True/False,The outcome variable is also called the dependent variable.,True
+The geom_density() function in ggplot2 creates a line plot.,"True, False",The geom_density() function creates a density plot.,False
+The data was analyzed using a linear regression model.,"True, False",A linear regression model was used for analysis.,True
+25 patients in the peptic ulcer dataset had fever.,"True, False",25 patients had fever.,True
+The study's findings were published in an international journal.,"True, False",Findings were published in an international journal.,True
+Forward selection in stepwise regression starts with all predictor variables.,True/False,Forward selection starts with an intercept-only model.,False
+The gapminder dataset includes data on life expectancy.,True/False,The gapminder dataset includes data on life expectancy.,True
+The study found no significant difference in blood pressure between age groups.,"True, False",There was a significant difference in blood pressure between age groups.,False
+20 patients in the peptic ulcer dataset had anemia.,"True, False",20 patients had anemia.,True
+The mean systolic blood pressure for male patients in the peptic ulcer dataset is 125.84.,"True, False",The mean systolic blood pressure for male patients is 128.56.,False
+The glm() function in R is used for generalized linear models.,True/False,The glm() function stands for generalized linear models.,True
+Participants were advised to maintain their usual diet during the study.,"True, False",Participants were advised to maintain their usual diet.,True
+The data analysis was performed using R software.,"True, False",R software was used for data analysis.,True
+The mean diastolic blood pressure for female patients in the peptic ulcer dataset is 66.68.,"True, False",The mean diastolic blood pressure for female patients is 66.68.,True
+The augment() function from the broom package can calculate predicted probabilities for each observation.,True/False,The augment() function can be used to add predicted probabilities and other model diagnostics to the data.,True
+The study's results were statistically significant.,"True, False",The results were statistically significant.,True
+25% of patients in the peptic ulcer dataset had nausea.,"True, False",25% of patients had nausea.,True
+The geom_line() function in ggplot2 creates a bar chart.,"True, False",The geom_line() function creates a line plot.,False
+The primary investigator of the study was Dr. Smith.,"True, False",Dr. Smith was the primary investigator.,True
+31% of patients in the peptic ulcer dataset had localized tenderness.,"True, False",31% of patients had localized tenderness.,True
+The primary investigator had no conflicts of interest in the study.,"True, False",The primary investigator had no conflicts of interest.,True
+The study's hypothesis was that increased physical activity would lead to weight loss.,"True, False",The hypothesis focused on blood pressure reduction.,False
+The gapminder dataset includes data on global health and economics.,True/False,The gapminder dataset includes data on global health and economics.,True
+"The study used a mixed-methods approach, combining quantitative and qualitative data.","True, False",A mixed-methods approach was used.,True
+The read_xlsx() function is used to read data from Excel files into R.,"True, False",The read_xlsx() function is used to read Excel files into R.,True
+The primary investigator was affiliated with a university.,"True, False",The primary investigator was affiliated with a university.,True
+The coronary dataset is in STATA format.,True/False,The dataset is in STATA format.,True
+The stroke.dta dataset includes 226 observations.,True/False,The dataset contains 226 observations of stroke patients.,True
+The alpha argument in ggplot2 is used to adjust the size of points.,True/False,"The alpha argument in ggplot2 is used to adjust the opacity of points, not their size.",False
+The mean platelet count in the peptic ulcer dataset is 400.,"True, False",The mean platelet count is 400.,True
+26 patients in the peptic ulcer dataset had large perforation.,"True, False",26 patients had large perforation.,True
+The study's intervention was delivered by trained fitness instructors.,"True, False",Trained fitness instructors delivered the intervention.,True
+A lower AIC value indicates a better-fitting model.,True/False,Lower AIC values indicate a model that better fits the data.,True
+The exercise program lasted for 8 weeks.,"True, False",The exercise program lasted for 12 weeks.,False
+The study was conducted in 2021.,"True, False",The study was conducted in 2020.,False
+Diastolic blood pressure is a predictor variable in the example provided.,True/False,Diastolic blood pressure is a predictor variable.,True
+Binary logistic regression is used for predicting outcomes that have two categories.,True/False,Binary logistic regression models the probability of a binary outcome based on one or more predictor variables.,True
+"In logistic regression, the dependent variable must have more than two levels.",True/False,The dependent variable in logistic regression must be binary (have two levels).,False
+"In the dataset 'stroke.dta', the outcome variable is 'status'.",True/False,The 'status' variable represents the outcome of each patient during hospitalization (alive or dead).,True
+The participants were randomly selected from the population.,"True, False",Participants were randomly selected.,True
+Stepwise selection can start with either forward or backward selection methods.,True/False,Stepwise selection can start with either method.,True
+The ggtitle() function in ggplot2 is used to add a title to a plot.,True/False,The ggtitle() function in ggplot2 is used to add a title to a plot.,True
+A high Glasgow Coma Scale (GCS) score is associated with better outcomes in stroke patients.,True/False,"A higher GCS score indicates a better level of consciousness, associated with better outcomes.",True
+The log odds for death is calculated using the logistic regression coefficients.,True/False,The log odds is a linear combination of the regression coefficients and the predictor variables.,True
+The facet_wrap() function in ggplot2 is used to split plots.,"True, False",The facet_wrap() function is used to split plots.,True
+1 patient in the peptic ulcer dataset had septic shock and survived.,"True, False",1 patient had septic shock and survived.,True
+The study found a positive correlation between exercise frequency and blood pressure reduction.,"True, False",There was a positive correlation between exercise frequency and blood pressure reduction.,True
+The mean TWC in the peptic ulcer dataset is 15.2.,"True, False",The mean TWC is 13.03.,False
+The study's results were published in a high-impact journal.,"True, False",The results were published in a high-impact journal.,True
+The study found a significant reduction in participants' BMI.,"True, False","The focus was on blood pressure, not BMI.",False
+Linear regression is the main focus of Chapter 7.,True/False,Chapter 7 focuses on linear regression.,True
+Stepwise regression methods help in automated variable selection.,True/False,Stepwise methods aid in variable selection.,True
+AIC stands for Akaike Information Criterion.,True/False,AIC is a measure used to compare the goodness of fit of different statistical models.,True
+The study included a cost-effectiveness analysis of the exercise program.,"True, False",A cost-effectiveness analysis was included.,True
+The Hosmer-Lemeshow test assesses the goodness of fit for logistic regression models.,True/False,The Hosmer-Lemeshow test compares observed and predicted frequencies to assess model fit.,True
+Visualization of data helps in understanding data patterns and relationships.,True/False,Visualization aids in understanding data.,True
+The study's primary focus was on reducing cholesterol levels.,"True, False",The primary focus was on blood pressure.,False
+Data analysis was conducted using Python software.,"True, False",Data analysis was conducted using R software.,False
+The logistic model can only be used for continuous variables.,True/False,"The logistic model is used for binary outcome variables, which are categorical.",False
+The summary() function provides the detailed summary of the logistic regression model.,True/False,"The summary() function in R provides coefficients, standard errors, z-values, and p-values for the model.",True
+The group_by() function in dplyr is used to group data by a specific variable.,"True, False",The group_by() function is used to group data by a specific variable.,True
+The function tidy() from the broom package provides a tidy summary of the model coefficients.,True/False,"The tidy() function formats the model summary into a clean, easy-to-read data frame.",True
+The p-value threshold for variable selection in exploratory research is often set at 0.25.,True/False,The threshold is often set at 0.25.,True
+The primary outcome measure was body mass index (BMI).,"True, False",The primary outcome measure was systolic blood pressure.,False
+Stepwise selection can potentially lead to overfitting the model.,True/False,Stepwise selection can lead to overfitting.,True
+10 patients in the peptic ulcer dataset had an anastomotic leak.,"True, False",10 patients had an anastomotic leak.,True
+The study found a significant interaction effect between age and exercise on blood pressure.,"True, False",There was a significant interaction effect between age and exercise.,True
+The ggplot2 package is primarily used for data cleaning in R.,"True, False",The ggplot2 package is primarily used for data visualization.,False
+The glm() function cannot handle categorical predictor variables.,True/False,The glm() function can handle both continuous and categorical predictor variables.,False
+There are 121 observations in the peptic ulcer dataset.,"True, False",There are 121 observations in the dataset.,True
+The data collection involved both surveys and physical measurements.,"True, False",Data collection included surveys and physical measurements.,True
+The readxl package is used for importing data into R.,"True, False","The readxl package is used for importing data, specifically Excel files, into R.",True
+The maximum population in the gapminder dataset is 1.319e+09.,True/False,The maximum population value in the gapminder dataset is 1.319e+09.,True
+The study's primary outcome was assessed using both objective and subjective measures.,"True, False",Both objective and subjective measures were used.,True
+The outcome variable in logistic regression is also known as the dependent variable.,True/False,"The outcome variable, or dependent variable, is what the logistic regression model aims to predict.",True
+Backward selection starts with an intercept-only model.,True/False,Backward selection starts with a model containing all variables.,False
+Participants' physical activity levels were measured using accelerometers.,"True, False",Accelerometers were used to measure physical activity levels.,True
+Participants were required to attend a weekly group meeting.,"True, False",No weekly group meetings were required.,False
+The study was approved by an institutional review board (IRB).,"True, False",The study was IRB approved.,True
+The glm() function is specific to R and not used in other programming languages.,True/False,The glm() function is specific to R.,True
+Stroke type and diabetes have no interaction effect in the logistic regression model.,True/False,The interaction term between stroke type and diabetes was not statistically significant.,True
+The primary outcome measure was diastolic blood pressure.,"True, False",The primary outcome measure was systolic blood pressure.,False
+The study had a dropout rate of 5%.,"True, False",The dropout rate was 10%.,False
+The study participants were randomly assigned to intervention and control groups.,"True, False",Participants were randomly assigned to groups.,True
+ggplot2 can be used to create scatter plots in R.,True/False,ggplot2 can create scatter plots.,True
+The participants provided informed consent before taking part in the study.,"True, False",Participants provided informed consent.,True
+The read_xlsx() function is used to read CSV files into R.,"True, False",The read_xlsx() function is used to read Excel files.,False
+The outcome variable in binary logistic regression is continuous.,True/False,The outcome variable in binary logistic regression is categorical with two levels.,False
+The data was collected through online surveys.,"True, False",The data was collected through in-person interviews.,False
+The sample size of the study was 500 participants.,"True, False",The sample size was 300 participants.,False
+Participants' body weight was measured every two weeks during the study.,"True, False",Body weight was measured biweekly.,True
+The coronary.dta dataset contains data related to coronary heart disease.,True/False,The dataset is used for analyzing coronary heart disease.,True
+The labs() function in ggplot2 is used to set axis labels.,"True, False",The labs() function is used to set axis labels.,True
+ggplot2 is a part of the tidyverse package.,True/False,ggplot2 is included in the tidyverse package.,True
+The study used a Likert scale to measure participant responses.,"True, False",A Likert scale was used to measure responses.,True
+The glm() function requires the family argument to specify the type of model to be fitted.,True/False,The family argument specifies the error distribution and link function to be used in the model.,True
+Stroke type is a binary variable in the 'stroke.dta' dataset.,True/False,Stroke type is categorized as either Ischemic Stroke (IS) or Hemorrhagic Stroke (HS).,True
+The results of the study were published in a peer-reviewed journal.,"True, False",The results were published in a peer-reviewed journal.,True
+The study's results were used to develop new guidelines for physical activity.,"True, False",Results contributed to new guidelines.,True
+Data transformation is sometimes necessary before applying regression models.,True/False,Data transformation can be necessary.,True
+Logistic regression assumes a linear relationship between the predictor variables and the log odds of the outcome.,True/False,Logistic regression assumes that the log odds of the outcome is a linear combination of the predictor variables.,True
+The LogisticDx package in R is used for model assessment in logistic regression.,True/False,The LogisticDx package provides functions for assessing the fit and diagnostics of logistic regression models.,True
+John Tukey promoted the concept of Exploratory Data Analysis.,"True, False",John Tukey promoted the concept of EDA.,True
+The dataset 'stroke.dta' includes information on patient sex.,True/False,The 'sex' variable in the dataset indicates whether the patient is male or female.,True
+The study had an attrition rate of 15%.,"True, False",The attrition rate was 10%.,False
+The study included a qualitative component to assess participant experiences.,"True, False",A qualitative component was included to assess experiences.,True
+The R programming language is widely used for statistical analysis.,True/False,R is widely used for statistical analysis.,True
+The tidyverse package includes tools for data transformation and visualization.,True/False,tidyverse includes tools for both purposes.,True
+The str() function in R is used to view the structure of a dataset.,True/False,The str() function in R is used to view the structure of a dataset.,True
+The default theme in ggplot2 is theme_gray().,True/False,The default theme in ggplot2 is theme_gray().,True
+The coord_flip() function in ggplot2 is used to add labels.,"True, False",The coord_flip() function is used to flip coordinates.,False
+The study's findings support current guidelines on exercise and blood pressure.,"True, False",The findings support current guidelines.,True
+The study included participants from multiple ethnic backgrounds.,"True, False",Participants were from multiple ethnic backgrounds.,True
+Logistic regression can be used to model probabilities.,True/False,Logistic regression models the probability of a binary outcome based on predictor variables.,True
+The 'gdpPercap' variable in the gapminder dataset represents GDP per capita.,True/False,The 'gdpPercap' variable in the gapminder dataset represents GDP per capita.,True
+The study's findings were consistent with previous research.,"True, False",The findings were consistent with previous research.,True
+The study was a follow-up to a previous study on the same topic.,"True, False",It was a follow-up study.,True
+The summary() function in R provides descriptive statistics for each variable in a dataset.,True/False,The summary() function in R provides descriptive statistics for each variable in a dataset.,True
+The glm() function in R is used to fit logistic regression models.,True/False,"The glm() function is used to fit generalized linear models, including logistic regression.",True
+The study was conducted in a rural setting.,"True, False",The study was conducted in both urban and rural settings.,False
+The study excluded participants with a history of heart disease.,"True, False",Participants with a history of heart disease were excluded.,True
+10 patients in the peptic ulcer dataset were in the ICU.,"True, False",10 patients were in the ICU.,True
+The variable 'year' in the gapminder dataset is a factor.,True/False,The variable 'year' is an integer in the gapminder dataset.,False
+R-squared measures the proportion of variance explained by the model.,True/False,R-squared measures the proportion of variance explained by the model.,True
+The ggplot2 function geom_bar() is used to create line plots.,True/False,"The ggplot2 function geom_bar() is used to create bar charts, not line plots.",False
+The study participants were all from urban areas.,"True, False",Participants were from both urban and rural areas.,False
+The gtsummary package is used for data visualization in R.,"True, False",The gtsummary package is used for summarizing data.,False
+All participants in the study were over the age of 50.,"True, False",Participants' ages ranged from 18 to 65.,False
+The study was designed to test the long-term effects of exercise on blood pressure.,"True, False","The study tested short-term effects, not long-term.",False
+Residual plots are used to check the assumptions of linear regression.,True/False,Residual plots are used to check assumptions.,True
+The variable 'country' in the gapminder dataset is an integer.,True/False,The 'country' variable is a factor variable in the gapminder dataset.,False
+The study reported no adverse events related to the exercise program.,"True, False",No adverse events were reported.,True
+The study used a cross-sectional design.,"True, False",The study used a cross-sectional design.,True
+The mean hemoglobin level in the peptic ulcer dataset is 11.5.,"True, False",The mean hemoglobin level is 12.32.,False
+Visualization of residuals is essential for assessing model fit.,True/False,Visualization of residuals is important for model fit assessment.,True
+The tidy() function in R is used to clean datasets.,True/False,The tidy() function is used to tidy up glm output.,False
+The gapminder dataset has 1704 observations.,True/False,The gapminder dataset contains a total of 1704 observations.,True
+Multiple linear regression can be performed using the lm() function in R.,True/False,Multiple linear regression is performed using the glm() function.,False
+Diabetes (dm) is not included as a variable in the stroke.dta dataset.,True/False,The stroke.dta dataset includes 'dm' as a variable indicating the history of diabetes.,False
+The primary goal of Exploratory Data Analysis (EDA) is to build predictive models.,"True, False",The primary goal of EDA is to discover patterns in data.,False
+The study found no correlation between exercise and cholesterol levels.,"True, False",No correlation was found between exercise and cholesterol.,True
+The logistic regression model can handle both continuous and categorical predictor variables.,True/False,Logistic regression models can include both continuous and categorical variables as predictors.,True
+The study's sample size calculation was based on a power analysis.,"True, False",A power analysis was conducted for sample size calculation.,True
+The outcome variable in a regression model is also called the independent variable.,True/False,The outcome variable is called the dependent variable.,False
+The mean age of patients in the peptic ulcer dataset is 55 years.,"True, False",The mean age of patients is 60.43 years.,False
+The tbl_summary() function in gtsummary is used to create plots.,"True, False",The tbl_summary() function is used to summarize data.,False
+The control group was asked to maintain their usual physical activity levels.,"True, False",The control group maintained usual activity levels.,True
+The study included a qualitative analysis of participants' experiences with the exercise program.,"True, False",A qualitative analysis of experiences was included.,True
+The foreign package in R is used to read SPSS and STATA datasets.,True/False,The foreign package is used to read these datasets.,True
+The study's data collection was completed in 3 months.,"True, False",Data collection took 6 months.,False
+The study measured participants' cholesterol levels in addition to blood pressure.,"True, False",Only blood pressure was measured.,False

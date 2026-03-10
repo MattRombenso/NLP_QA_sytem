@@ -1,0 +1,51 @@
+question,potential_answers,ground_truth,answer
+The primary outcome measure was systolic blood pressure.,"True, False",The primary outcome measure was systolic blood pressure.,True
+Participants' dietary habits were recorded as part of the study.,"True, False",Dietary habits were recorded.,True
+The study included both male and female participants.,"True, False",The study included both male and female participants.,True
+Participants' smoking habits were recorded as part of the study.,"True, False",Smoking habits were recorded.,True
+The study found a significant correlation between age and blood pressure.,"True, False",There was a significant correlation between age and blood pressure.,True
+The coronary.dta dataset contains 300 observations.,True/False,The dataset contains 200 observations.,False
+The outcome variable in the simple linear regression example is blood pressure.,True/False,The outcome variable is cholesterol level.,False
+The mean systolic blood pressure in the peptic ulcer dataset is 130.4.,"True, False",The mean systolic blood pressure is 128.56.,False
+Interaction terms in logistic regression models are represented by the product of two predictor variables.,True/False,Interaction terms are created by multiplying two predictor variables to assess their combined effect.,True
+"In logistic regression, the log odds is a linear combination of the predictor variables and their coefficients.",True/False,The log odds of the outcome is a linear combination of the predictor variables and their coefficients.,True
+The geom_smooth() function in ggplot2 creates a smooth line plot.,"True, False",The geom_smooth() function creates a smooth line plot.,True
+Multiple linear regression can handle more than one predictor variable.,True/False,Multiple linear regression can handle more than one predictor variable.,True
+The study used a randomized controlled trial (RCT) design.,"True, False",The study used an RCT design.,True
+The study used qualitative methods to collect data.,"True, False",Quantitative methods were used to collect data.,False
+The study found no significant difference in blood pressure between genders.,"True, False",There was a significant difference in blood pressure between genders.,False
+The p-value indicates the probability of observing the data given that the null hypothesis is true.,True/False,The p-value helps determine the statistical significance of the observed effect.,True
+The study's intervention included dietary changes.,"True, False",The intervention did not include dietary changes.,False
+The study used a control group for comparison.,"True, False",A control group was used for comparison.,True
+A higher systolic blood pressure (sbp) is associated with a higher probability of death in stroke patients.,True/False,Higher systolic blood pressure is generally associated with worse outcomes in stroke patients.,True
+The range of the PULP score in the peptic ulcer dataset is 1-7.,"True, False",The range of the PULP score is 1-7.,True
+Logistic regression is appropriate for modeling the relationship between a binary dependent variable and multiple independent variables.,True/False,Logistic regression can model the relationship between a binary outcome and multiple predictors.,True
+The geom_boxplot() function in ggplot2 creates a scatter plot.,"True, False",The geom_boxplot() function creates a boxplot.,False
+The mean diastolic blood pressure in the peptic ulcer dataset is 72.07.,"True, False",The mean diastolic blood pressure is 72.07.,True
+The study found a significant reduction in blood pressure after 6 months.,"True, False",The study was completed in 3 months.,False
+The coord_flip() function in ggplot2 is used to change colors.,"True, False",The coord_flip() function is used to flip coordinates.,False
+Simple linear regression is not suitable for more than one predictor variable.,True/False,Simple linear regression is suitable for one predictor variable.,True
+An odds ratio greater than 1 indicates an increased odds of the outcome occurring.,True/False,An odds ratio greater than 1 suggests a positive association between the predictor and the outcome.,True
+The study found that regular exercise significantly lowered blood pressure.,"True, False",Regular exercise significantly lowered blood pressure.,True
+30 patients in the peptic ulcer dataset had vomiting.,"True, False",30 patients had vomiting.,True
+Participants were required to fast before their blood pressure was measured.,"True, False",Participants were not required to fast.,False
+79% of patients in the peptic ulcer dataset are male.,"True, False",79% of patients are male.,True
+The glm() function can be used for logistic regression models.,True/False,"The glm() function is used for various types of regression, including logistic.",True
+All participants were required to attend weekly exercise sessions.,"True, False",Participants attended weekly exercise sessions.,True
+Participants were required to wear heart rate monitors during exercise sessions.,"True, False",Participants wore heart rate monitors during exercise sessions.,True
+2 patients in the peptic ulcer dataset had septic shock.,"True, False",2 patients had septic shock.,True
+The coronary.dta dataset is used for practicing linear regression techniques.,True/False,The dataset is used for practice in the chapter.,True
+The primary outcome measure was the reduction in diastolic blood pressure.,"True, False",The primary outcome was systolic blood pressure reduction.,False
+The glm() function is used to fit both simple and multiple linear regression models.,True/False,The glm() function is used for both types of regression.,True
+The study's results indicated a dose-response relationship between exercise intensity and blood pressure reduction.,"True, False",A dose-response relationship was found.,True
+ggplot2 is used for data visualization in R.,True/False,ggplot2 is a package for data visualization.,True
+The study's results were shared with participants at the end of the study.,"True, False",Results were shared with participants.,True
+R-squared is always a value between 0 and 1.,True/False,R-squared ranges between 0 and 1.,True
+Interaction terms are represented by the plus (+) symbol in R.,True/False,Interaction terms are represented by the asterisk (*) symbol.,False
+The study included a follow-up period of 6 months.,"True, False",There was no follow-up period.,False
+The median age of patients in the peptic ulcer dataset is 55.,"True, False",The median age of patients is 60.,False
+The study's intervention included a physical exercise program.,"True, False",The intervention included a physical exercise program.,True
+The study used a double-blind design.,"True, False",The study was not double-blind.,False
+Participants were compensated for their time and travel expenses.,"True, False",Participants were compensated for time and travel.,True
+The facet_wrap() function in ggplot2 is used to create subplots based on a factor variable.,True/False,The facet_wrap() function in ggplot2 is used to create subplots based on a factor variable.,True
+A higher Glasgow Coma Scale (GCS) score indicates a higher probability of death.,True/False,A higher GCS score indicates a lower probability of death.,False

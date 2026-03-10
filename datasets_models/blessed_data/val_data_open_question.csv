@@ -1,0 +1,51 @@
+question,ground_truth,answer
+Do you agree that understanding the theory behind linear regression is as important as applying it?,Understanding theory is important.,Yes
+Do you think the summary function in R provides sufficient information about a dataset?,The summary function provides basic descriptive statistics that are often sufficient for initial analysis.,Yes
+Is it important to use visual aids like scatter plots and histograms to explain regression results?,Visual aids help in explaining results.,Yes
+Was the sample size calculation method appropriate for this study?,Opinions may vary on the appropriateness of the sample size calculation method.,Yes
+Should ggplot2 be the primary tool for data visualization in R?,ggplot2 is widely used for data visualization in R.,Yes
+Should the study have focused on a different primary outcome measure?,Opinions may vary on the choice of primary outcome measure.,No
+Is it necessary to visualize residuals when assessing model fit?,Visualizing residuals is important for model assessment.,Yes
+Should the study have included participants with a history of heart disease?,Opinions may vary on the inclusion criteria regarding heart disease history.,Yes
+Do you think the use of wearable devices for physical activity data collection was effective?,The effectiveness of wearable devices for data collection is subjective.,Yes
+Do you think that presenting the log odds helps in understanding the effect of predictor variables?,Presenting log odds can clarify the magnitude and direction of predictor effects.,Yes
+Is it necessary to use the augment() function from the broom package for adding model diagnostics?,The augment() function adds valuable diagnostic information to the data.,Yes
+Do you think the current variable names in the gapminder dataset are intuitive?,"The variable names like country, year, lifeExp, pop, and gdpPercap are intuitive and descriptive.",Yes
+Do you believe that presenting odds ratios is more intuitive than presenting log odds?,Odds ratios are generally easier to interpret for most audiences.,Yes
+Is it beneficial to use the here package for ensuring proper directory management in R projects?,The here package helps in managing file paths efficiently.,Yes
+"In your view, is the logistic regression model sufficient for analyzing complex medical datasets?","While logistic regression is powerful, complex datasets may require more advanced methods.",No
+Do you believe the cross-sectional design was appropriate for this study?,The appropriateness of the cross-sectional design can be debated.,Yes
+Do you think the interpretation of logistic regression results is straightforward for healthcare professionals?,Interpreting logistic regression results can be challenging and often requires statistical knowledge.,No
+Is the mean platelet count of 400 considered high?,A mean platelet count of 400 is considered high.,Yes
+Was the double data entry method sufficient to ensure data quality?,The sufficiency of the double data entry method for data quality is subjective.,Yes
+Is it beneficial to use the tidy() function from the broom package for summarizing model results?,The tidy() function helps in organizing model results in a readable format.,Yes
+Is it beneficial to use packages like gtsummary for summarizing regression results?,gtsummary helps in summarizing results.,Yes
+Should more detailed metadata be provided with the gapminder dataset?,Detailed metadata could help users understand the dataset better.,Yes
+Do you think the gapminder dataset should include more variables related to environmental issues?,More variables related to environmental issues could provide insights into the impact of environment on development.,Yes
+Is it surprising that only 1 patient with septic shock survived in the dataset?,It is notable that only 1 patient survived.,Yes
+Should the range of the PULP score be considered when assessing patient severity?,The range of the PULP score is important for assessing severity.,Yes
+Is it important to include both continuous and categorical variables in logistic regression models?,Including both types of variables can provide a comprehensive analysis.,Yes
+Do you agree that the male predominance in the peptic ulcer dataset affects the analysis?,Male predominance can affect the analysis of the peptic ulcer dataset.,Yes
+Do you think the range of GDP per capita values in the gapminder dataset is adequate for economic analysis?,The range from 241.2 to 113523.1 provides a broad view of economic disparities.,Yes
+Do you believe that adding interaction terms always improves the model fit?,Adding interaction terms can improve model fit but can also complicate the model.,No
+Should vomiting be considered a significant symptom in the peptic ulcer dataset?,Vomiting is a significant symptom in the peptic ulcer dataset.,Yes
+Should the logistic regression model always include an assessment of residuals?,Assessing residuals can help identify model fit issues.,Yes
+Was the use of accelerometers for physical activity measurement appropriate?,The appropriateness of using accelerometers for measurement can be debated.,Yes
+Do you agree that presenting adjusted log odds ratio is important for model interpretation?,Adjusted log odds ratios provide a clearer understanding of predictor effects.,Yes
+Was the main hypothesis of the study clearly stated and justified?,The clarity and justification of the main hypothesis can be debated.,Yes
+Do you think that the use of the glm() function in R is user-friendly for beginners?,The glm() function can be complex for beginners and requires understanding of R programming.,No
+Is the use of ggplot2 preferred over base R for data visualization?,ggplot2 is preferred for its flexibility and aesthetics.,Yes
+Should more visualization functions be added to ggplot2 to cover advanced analytical needs?,More visualization functions could address advanced analytical needs and enhance capabilities.,Yes
+Should ICU admission rates be highlighted in health data analysis?,ICU admission rates are critical in health data analysis.,Yes
+Is it useful to use the geom_bar function for creating bar charts in ggplot2?,The geom_bar function is specifically designed for creating bar charts.,Yes
+Is it beneficial to use the aes function for aesthetic mappings in ggplot2?,The aes function is crucial for defining aesthetic mappings in ggplot2.,Yes
+Should the gapminder dataset include more indicators of social development?,Including more indicators of social development could provide a holistic view of global progress.,Yes
+Was the government grant an appropriate funding source for this study?,The appropriateness of the funding source is subjective.,Yes
+Is it useful to use the summary function to get an overview of the dataset?,"The summary function provides a quick overview of the dataset, including basic statistics.",Yes
+Should the gapminder dataset include more variables on economic development?,Including more variables on economic development could provide deeper insights into economic trends.,Yes
+Do you believe that transforming predictor variables can improve model performance?,Transforming predictors can improve performance.,Yes
+Should the study have used a mixed-methods approach?,The choice of using a mixed-methods approach is subjective.,No
+Is it necessary to understand the concept of multiple linear regression for advanced data analysis?,Multiple linear regression is essential for advanced analysis.,Yes
+Do you agree that linear regression assumptions must be checked before interpreting results?,Checking assumptions is crucial.,Yes
+Is the mean diastolic blood pressure of 66.68 concerning for female patients?,It may not be concerning depending on context.,No
+Do you believe that the geom_point function is essential for scatter plot creation in ggplot2?,The geom_point function is essential for creating scatter plots.,Yes
